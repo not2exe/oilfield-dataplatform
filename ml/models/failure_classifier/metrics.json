@@ -1,0 +1,90 @@
+{
+  "logistic_regression": {
+    "precision_train": 0.43478260869565216,
+    "recall_train": 1.0,
+    "f1_train": 0.6060606060606061,
+    "roc_auc_train": 0.9952066115702479,
+    "pr_auc_train": 0.7419696969696968,
+    "confusion_matrix_train": [
+      [
+        592,
+        13
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "precision_test": 0.9393939393939394,
+    "recall_test": 1.0,
+    "f1_test": 0.96875,
+    "roc_auc_test": 0.8709677419354839,
+    "pr_auc_test": 0.9908859026553867,
+    "confusion_matrix_test": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        31
+      ]
+    ]
+  },
+  "random_forest": {
+    "precision_train": 0.5882352941176471,
+    "recall_train": 1.0,
+    "f1_train": 0.7407407407407407,
+    "roc_auc_train": 0.9990082644628099,
+    "pr_auc_train": 0.9625,
+    "confusion_matrix_train": [
+      [
+        598,
+        7
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "precision_test": 0.9393939393939394,
+    "recall_test": 1.0,
+    "f1_test": 0.96875,
+    "roc_auc_test": 0.4516129032258065,
+    "pr_auc_test": 0.9539465137785725,
+    "confusion_matrix_test": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        31
+      ]
+    ]
+  },
+  "best_model": "logistic_regression",
+  "trained_at": "2026-05-22T11:36:40+00:00",
+  "feature_names": [
+    "temperature",
+    "vibration",
+    "current",
+    "rpm",
+    "pressure",
+    "z_temperature",
+    "z_vibration",
+    "z_current",
+    "z_rpm",
+    "temp_rolling_mean_6h",
+    "temp_rolling_std_6h",
+    "vibration_rolling_mean_6h",
+    "vibration_rolling_std_6h",
+    "vibration_diff_3h",
+    "current_rolling_mean_6h"
+  ],
+  "split_ts": "2025-10-03 12:00:00",
+  "train_size": 615,
+  "test_size": 33,
+  "train_positive": 10,
+  "test_positive": 31
+}

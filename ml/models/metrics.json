@@ -1,0 +1,33 @@
+{
+  "linear_regression": {
+    "mae_train": 5.575463318916159,
+    "rmse_train": 6.621449800427943,
+    "r2_train": 0.10120924295230938,
+    "mae_test": 6.872326842539908,
+    "rmse_test": 8.681765760593436,
+    "r2_test": -0.17236815900936553
+  },
+  "random_forest": {
+    "mae_train": 2.9391841309682825,
+    "rmse_train": 3.542810753951353,
+    "r2_train": 0.7426949414394144,
+    "mae_test": 6.7796827005276175,
+    "rmse_test": 8.511295952928078,
+    "r2_test": -0.126780364746494
+  },
+  "best_model": "random_forest",
+  "trained_at": "2026-05-22T11:36:38+00:00",
+  "feature_names": [
+    "avg_pump_speed",
+    "avg_pump_current",
+    "avg_pressure_in",
+    "avg_pressure_out",
+    "avg_temperature",
+    "avg_vibration",
+    "hours_with_data",
+    "downtime_ratio",
+    "downtime_hours"
+  ],
+  "train_size": 92,
+  "test_size": 28
+}
