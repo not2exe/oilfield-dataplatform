@@ -1,0 +1,30 @@
+# secrets / local env
+.env
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# logs
+*.log
+airflow/logs/
+
+# docker bind-mount points (created automatically, kept empty on host)
+notebooks/etl/
+notebooks/ml/
+
+# persisted data (docker named volumes / local dumps)
+data/
+postgres_data/
+minio_data/
+airflow_logs/
+superset_home/
+
+# editors / os
+.DS_Store
+.vscode/
+.idea/
+
+# ML artifacts are committed on purpose (reproducibility without a full ml_retrain run):
+# ml/models/ is NOT ignored.

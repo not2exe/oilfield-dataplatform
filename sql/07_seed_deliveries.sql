@@ -1,0 +1,50 @@
+-- sql/07_seed_deliveries.sql
+INSERT INTO drivers (driver_id, name, experience_years, region) VALUES
+(1, 'Ivan Petrov', 12, 'Khanty-Mansiysk'),
+(2, 'Sergey Volkov', 8, 'Khanty-Mansiysk'),
+(3, 'Andrey Smirnov', 20, 'Yamalo-Nenets'),
+(4, 'Dmitry Kozlov', 5, 'Khanty-Mansiysk'),
+(5, 'Pavel Orlov', 15, 'Yamalo-Nenets'),
+(6, 'Nikolay Sokolov', 3, 'Khanty-Mansiysk'),
+(7, 'Mikhail Lebedev', 18, 'Yamalo-Nenets'),
+(8, 'Alexey Morozov', 9, 'Khanty-Mansiysk');
+
+INSERT INTO vehicles (vehicle_id, plate_number, capacity_ton, fuel_type) VALUES
+(1, 'X123AO86', 25.00, 'diesel'),
+(2, 'Y456BP86', 20.00, 'diesel'),
+(3, 'Z789CK89', 30.00, 'gas'),
+(4, 'A234DM86', 15.00, 'diesel'),
+(5, 'B567EH89', 28.00, 'gas'),
+(6, 'C890FT86', 22.00, 'diesel');
+
+INSERT INTO deliveries (date, source, destination, product_type, volume_ton, cost_usd, delay_hours, distance_km, weather_conditions, driver_id, vehicle_id) VALUES
+('2025-10-10', 'Yamburg', 'Refinery-Tyumen', 'oil', 10.92, 550.86, 3.53, 263.86, 'rain', 4, 4),
+('2025-10-06', 'Yamburg', 'Refinery-Omsk', 'gas', 11.86, 510.91, 4.23, 194.29, 'snow', 6, 2),
+('2025-10-06', 'Priobskoye', 'Refinery-Tyumen', 'gas', 11.17, 1280.80, 1.78, 497.56, 'clear', 6, 4),
+('2025-10-09', 'Samotlor', 'Refinery-Tyumen', 'gas', 10.96, 856.11, 3.91, 366.14, 'rain', 7, 4),
+('2025-10-08', 'Yamburg', 'Depot-Nizhnevartovsk', 'oil', 7.81, 1529.17, 6.62, 513.09, 'snow', 5, 2),
+('2025-10-07', 'Samotlor', 'Terminal-Surgut', 'oil', 12.10, 743.72, 2.16, 294.12, 'clear', 8, 4),
+('2025-10-01', 'Priobskoye', 'Refinery-Omsk', 'gas', 13.06, 361.85, 4.66, 142.51, 'fog', 5, 2),
+('2025-10-13', 'Priobskoye', 'Terminal-Surgut', 'oil', 10.03, 819.23, 6.85, 283.84, 'snow', 8, 5),
+('2025-10-14', 'Priobskoye', 'Refinery-Tyumen', 'oil', 13.65, 362.54, 1.86, 114.56, 'rain', 2, 4),
+('2025-10-10', 'Priobskoye', 'Terminal-Surgut', 'gas', 17.20, 1223.95, 7.50, 492.99, 'snow', 3, 2),
+('2025-10-10', 'Samotlor', 'Refinery-Tyumen', 'oil', 27.67, 1367.73, 6.29, 423.61, 'rain', 5, 5),
+('2025-10-04', 'Priobskoye', 'Depot-Nizhnevartovsk', 'gas', 10.48, 359.76, 1.94, 186.16, 'fog', 3, 6),
+('2025-10-08', 'Yamburg', 'Refinery-Omsk', 'gas', 18.51, 1287.83, 5.07, 472.89, 'snow', 2, 6),
+('2025-10-14', 'Priobskoye', 'Refinery-Tyumen', 'gas', 21.53, 1143.89, 1.82, 399.16, 'clear', 2, 6),
+('2025-10-08', 'Priobskoye', 'Refinery-Omsk', 'oil', 25.71, 752.81, 3.61, 235.77, 'fog', 5, 3),
+('2025-10-02', 'Priobskoye', 'Refinery-Tyumen', 'gas', 9.57, 1827.91, 3.68, 595.51, 'rain', 3, 4),
+('2025-10-14', 'Priobskoye', 'Refinery-Omsk', 'gas', 18.09, 366.29, 2.72, 187.71, 'rain', 5, 1),
+('2025-10-12', 'Samotlor', 'Depot-Nizhnevartovsk', 'oil', 9.27, 178.47, 1.57, 92.87, 'fog', 2, 1),
+('2025-10-12', 'Samotlor', 'Refinery-Tyumen', 'oil', 5.71, 540.07, 2.27, 260.69, 'clear', 3, 4),
+('2025-10-02', 'Priobskoye', 'Refinery-Tyumen', 'oil', 19.95, 917.85, 4.54, 292.05, 'rain', 1, 5),
+('2025-10-02', 'Samotlor', 'Refinery-Tyumen', 'gas', 16.29, 1150.10, 6.45, 374.27, 'snow', 2, 2),
+('2025-10-09', 'Priobskoye', 'Terminal-Surgut', 'gas', 5.46, 1193.74, 4.41, 515.89, 'rain', 5, 6),
+('2025-10-11', 'Samotlor', 'Depot-Nizhnevartovsk', 'gas', 12.42, 318.06, 3.10, 112.01, 'clear', 1, 2),
+('2025-10-14', 'Priobskoye', 'Refinery-Tyumen', 'gas', 18.66, 262.26, 0.67, 145.02, 'clear', 7, 3),
+('2025-10-01', 'Priobskoye', 'Refinery-Omsk', 'gas', 10.07, 1032.77, 2.64, 395.71, 'fog', 1, 4),
+('2025-10-05', 'Samotlor', 'Terminal-Surgut', 'oil', 26.18, 1324.37, 6.15, 585.87, 'snow', 2, 5),
+('2025-10-12', 'Samotlor', 'Refinery-Omsk', 'oil', 21.21, 573.06, 0.70, 181.25, 'clear', 7, 6),
+('2025-10-01', 'Priobskoye', 'Refinery-Omsk', 'gas', 5.19, 577.80, 5.59, 323.03, 'snow', 3, 6),
+('2025-10-13', 'Priobskoye', 'Refinery-Omsk', 'oil', 25.18, 606.55, 6.47, 199.59, 'snow', 1, 3),
+('2025-10-08', 'Samotlor', 'Refinery-Tyumen', 'oil', 8.93, 1259.10, 4.20, 475.33, 'rain', 3, 3);
